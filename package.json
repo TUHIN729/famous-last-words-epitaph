@@ -1,0 +1,1 @@
+{"description":"One-line tombstone epitaph of famous last words for make.fun's Famous Last Words: The Funniest Epitaph bounty.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"famous-last-words-epitaph","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
